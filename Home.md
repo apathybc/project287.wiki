@@ -2,7 +2,7 @@ Authors: Blake Apathy & Tucker Schurig
 
 Class: ECE 287 - Digital System Design
 
-Topic: Tic-Tac-Toe with a 2 Player mode & versus AI (3 modes: easy,medium,hard)
+Topic: Tic-Tac-Toe with a 2 Player mode & versus AI (3 modes: easy, medium, and hard)
 
 Description Of Topic:
 
