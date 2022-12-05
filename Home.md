@@ -1,5 +1,3 @@
-                                           Tic-Tac-Toe Project for ECE287 wiki !
-
 Authors: Blake Apathy & Tucker Schurig
 
 Class: ECE 287 - Digital System Design
