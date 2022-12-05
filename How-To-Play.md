@@ -7,6 +7,9 @@ The way our positions are set up is as follows:
 | 1 | 2 | 3 |
 | 4 | 5 | 6 |
 | 7 | 8 | 9 |
+
+Our game controls are mapped as follows: [Controls](https://imgur.com/a/omsmtVm)
+
 Choose what AI difficulty you would like to play against by selecting the corresponding button (KEY2 = hard, KEY1 = medium, KEY0 = easy) or do not press any button to keep it in the player versus player mode.
 
 PLAYER VS PLAYER : Player 1 (X's) always will have the first move, so they must give input for a position on the board by flipping one of the first nine switches(SW17-SW9), once flipping one of these switches your X will be displayed in the corresponding position on the tic-tac-toe board. However, before Player 2 is allowed to make a move, Player 1 must turn whatever switch they selected back to low. Once Player 1 flips their selected switch back to low, PLayer 2 (O's) can then make their move by flipping one of the second nine switches (SW8-SW0) to display the O in the corresponding position. Similar to Player 1 being required to flip their selected switch back to low in order for Player 2 to being able to make a move, Player 2 must do the same. Repeat this until a winner is detected
