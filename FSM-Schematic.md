@@ -1,1 +1,1 @@
-![](https://imgur.com/a/edsRDlk)
+[FSM Picture](https://imgur.com/a/edsRDlk)
