@@ -5,7 +5,9 @@ Compile the design and upload it to the FPGA. To better understand our design (S
 The way our positions are set up is as follows:
 
 | 1 | 2 | 3 |
+
 | 4 | 5 | 6 |
+
 | 7 | 8 | 9 |
 
 Our game controls are mapped as follows: [Controls](https://imgur.com/a/omsmtVm)
